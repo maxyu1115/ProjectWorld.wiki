@@ -12,7 +12,7 @@ Team Members:
 - Shanrui Zhang - Art
 - Zhenrui (Ferguson) Zhang - Modeling
 - Duanyang (Daniel) Wang - Modeling
-- Yong (Peter) Song - Code
+- [Yong (Peter) Song](https://github.com/Peter2000623) - Code - yongsong@berkeley.edu
 - Chuning Zhu - Code
 - Sinong (Simon) Zhan - Code
 - Jin Li - Music
